@@ -65,17 +65,6 @@ export function clearState() {
   }
 }
 
-export function hasInProgressExam() {
-  try {
-    const rawStr = localStorage.getItem(STORAGE_KEY)
-    if (!rawStr) return false
-    const parsed = JSON.parse(rawStr)
-    return parsed && parsed.phase === 'exam' && Array.isArray(parsed.questions) && parsed.questions.length > 0
-  } catch (e) {
-    return false
-  }
-}
-
 /**
  * Apply one clock tick (delta seconds elapsed since the previous tick).
  * This single function drives BOTH the module countdown AND the per-question

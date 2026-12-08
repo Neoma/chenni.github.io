@@ -109,6 +109,7 @@ export default function App() {
   function goTo(index) {
     setState((prev) => {
       if (index < 0 || index >= prev.questions.length) return prev
+      if (index === prev.currentIndex) return prev
       const qid = prev.questions[index].id
       const entry = prev.answers[qid] || makeAnswerEntry()
       let newEntry = entry

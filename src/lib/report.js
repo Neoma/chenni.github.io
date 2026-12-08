@@ -1,4 +1,5 @@
 // Utilities for the review/audit report and one-click export.
+import { classifyChange } from './store.js'
 
 export function formatSeconds(sec) {
   const s = Math.max(0, Math.round(Number(sec) || 0))
@@ -31,29 +32,11 @@ export function buildRows(questions, answers, report) {
     const answered = !!a.selected
     const correct = answered && a.selected === q.correct
     const history = a.history || []
-    const first = history.length ? history[0].option : null
-    const final = history.length ? history[history.length - 1].option : a.selected
-
-    // change classification
-    let changeType = null
-    let changeLabel = '未作答'
-    if (history.length) {
-      const firstCorrect = first === q.correct
-      const finalCorrect = final === q.correct
-      if (first === final) {
-        changeType = 'no_change'
-        changeLabel = '无修改'
-      } else if (firstCorrect && !finalCorrect) {
-        changeType = 'right_to_wrong'
-        changeLabel = '对改错'
-      } else if (!firstCorrect && finalCorrect) {
-        changeType = 'wrong_to_right'
-        changeLabel = '错改对'
-      } else {
-        changeType = 'wrong_to_wrong'
-        changeLabel = '错改错'
-      }
-    }
+    const change = classifyChange(q, a)
+    const first = change.first
+    const final = change.final
+    const changeType = change.type
+    const changeLabel = change.label
 
     const testingSec = Math.round(a.testingSec || 0)
     const remediatingSec = Math.round(remediating[q.id] || 0)

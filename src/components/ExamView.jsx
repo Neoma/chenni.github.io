@@ -66,9 +66,11 @@ function OptionRow({ letter, text, selected, eliminated, onSelect, onEliminate }
   )
 }
 
+const EMPTY_ENTRY = { selected: null, history: [], eliminated: [], marked: false }
+
 export default function ExamView({ state, actions }) {
   const q = state.questions[state.currentIndex]
-  const entry = state.answers[q.id]
+  const entry = state.answers[q.id] || EMPTY_ENTRY
   const isRW = q.section !== 'Math'
   const isLast = state.currentIndex === state.questions.length - 1
   const [showGrid, setShowGrid] = useState(false)
