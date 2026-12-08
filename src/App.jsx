@@ -1,9 +1,11 @@
 import { useEffect, useRef, useState } from 'react'
 import { loadState, saveState, clearState, applyTick, makeAnswerEntry, DEFAULT_STATE } from './lib/store'
-import { getDefaultBank, normalizeImportedQuestions } from './data/questions'
+import { getDefaultBank, normalizeImportedQuestions, normalizeQuestion } from './data/questions'
+import { fetchBank } from './lib/api'
 import Onboarding from './components/Onboarding'
 import ExamView from './components/ExamView'
 import ReportView from './components/ReportView'
+import AdminView from './components/AdminView'
 
 export default function App() {
   const [state, setState] = useState(() => loadState())
@@ -47,8 +49,14 @@ export default function App() {
     return qs.length
   }
 
-  function startExam(name, testNumber, mode) {
-    const bank = customBank && customBank.length ? customBank : getDefaultBank(mode)
+  async function startExam(name, testNumber, mode) {
+    // Prefer a custom import, then the backend bank, then the bundled bank.
+    let bank = customBank && customBank.length ? customBank : null
+    if (!bank) {
+      const remote = await fetchBank()
+      bank = remote ? remote.map((q, i) => normalizeQuestion(q, i)) : getDefaultBank(mode)
+    }
+    if (mode === 'quick10' && bank.length > 10) bank = bank.slice(0, 10)
     const answers = {}
     bank.forEach((q) => {
       answers[q.id] = makeAnswerEntry()
@@ -167,6 +175,11 @@ export default function App() {
     toggleTimerHidden,
     submitExam,
     saveAndExit,
+  }
+
+  const pathname = typeof window !== 'undefined' ? window.location.pathname : ''
+  if (/\/admin\/?$/.test(pathname)) {
+    return <AdminView />
   }
 
   if (state.phase === 'exam') {

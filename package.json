@@ -5,6 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "server": "node server/index.cjs",
+    "start": "node server/index.cjs",
     "build": "vite build",
     "preview": "vite preview"
   },

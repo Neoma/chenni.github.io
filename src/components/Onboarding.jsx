@@ -1,5 +1,5 @@
 import { useState, useRef } from 'react'
-import { User, FileJson, Play, Upload, RotateCcw, GraduationCap } from 'lucide-react'
+import { User, FileJson, Play, Upload, RotateCcw, GraduationCap, Database } from 'lucide-react'
 
 const MODES = [
   {
@@ -20,6 +20,7 @@ export default function Onboarding({ onStart, onImport, hasInProgress, onResume 
   const [mode, setMode] = useState('standard15')
   const [error, setError] = useState('')
   const [success, setSuccess] = useState('')
+  const [starting, setStarting] = useState(false)
   const fileRef = useRef(null)
 
   function fillDemo() {
@@ -27,13 +28,18 @@ export default function Onboarding({ onStart, onImport, hasInProgress, onResume 
     setTestNumber('B01')
   }
 
-  function handleStart() {
+  async function handleStart() {
     if (!name.trim() || !testNumber.trim()) {
       setError('请先填写学生姓名与测试编号（可点击“一键填入”）。')
       return
     }
     setError('')
-    onStart(name.trim(), testNumber.trim(), mode)
+    setStarting(true)
+    try {
+      await onStart(name.trim(), testNumber.trim(), mode)
+    } finally {
+      setStarting(false)
+    }
   }
 
   function handleFile(e) {
@@ -133,9 +139,10 @@ export default function Onboarding({ onStart, onImport, hasInProgress, onResume 
           <div className="mt-6 flex flex-col gap-3 sm:flex-row">
             <button
               onClick={handleStart}
-              className="flex flex-1 items-center justify-center gap-2 rounded-xl bg-blue-600 px-4 py-3 text-sm font-semibold text-white hover:bg-blue-700"
+              disabled={starting}
+              className="flex flex-1 items-center justify-center gap-2 rounded-xl bg-blue-600 px-4 py-3 text-sm font-semibold text-white hover:bg-blue-700 disabled:opacity-60"
             >
-              <Play size={16} /> 开始测评
+              <Play size={16} /> {starting ? '正在加载题库…' : '开始测评'}
             </button>
             <button
               onClick={() => fileRef.current && fileRef.current.click()}
@@ -156,8 +163,17 @@ export default function Onboarding({ onStart, onImport, hasInProgress, onResume 
           )}
         </div>
 
+        <div className="mt-4 flex items-center justify-center">
+          <a
+            href="/admin"
+            className="flex items-center gap-1.5 text-sm font-medium text-blue-600 hover:text-blue-700"
+          >
+            <Database size={15} /> 教师端 · 题库管理（增删改查）
+          </a>
+        </div>
+
         <p className="mt-6 text-center text-xs text-slate-400">
-          所有答题进度、计时器与过程埋点数据均保存在浏览器 localStorage，刷新页面 100% 保留。
+          所有答题进度、计时器与过程埋点数据均保存在浏览器 localStorage，刷新页面 100% 保留 · Build v1.1
         </p>
       </div>
     </div>
