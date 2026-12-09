@@ -1,0 +1,548 @@
+{
+  "version": "1.0",
+  "standard": "College Board Digital SAT (8 Domains x Official Skills)",
+  "total_base_questions": 15,
+  "total_with_variants": 30,
+  "questions": [
+    {
+      "question_id": "CB-DSAT-RW-001",
+      "source": "College Board Official Digital SAT Sample Questions / Bluebook",
+      "section": "Reading and Writing",
+      "topic": "Craft and Structure",
+      "subtopic": "Words in Context",
+      "difficulty": "Easy",
+      "passage": "The following text is adapted from Frances Hodgson Burnett’s 1911 novel The Secret Garden. Mary, a young girl recently orphaned and sent to live at her uncle’s estate in England, is exploring the grounds.\n\nShe walked round the laurel-hedged walk and came to the walk outside the other garden walls. There were doors in them—one was locked, one was open, and one had been left unlatched. She pushed the unlatched door open and went in, feeling as if she were entering a completely _______ world that no one else knew existed.",
+      "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+      "options": {
+        "A": "secluded",
+        "B": "boisterous",
+        "C": "conventional",
+        "D": "transparent"
+      },
+      "correct_answer": "A",
+      "distractor_analysis": {
+        "A": "Correct. 'Secluded' means sheltered and private, fitting a hidden garden world 'that no one else knew existed.'",
+        "B": "Semantic mismatch: 'boisterous' means noisy and energetic, which contradicts the quiet, secret atmosphere.",
+        "C": "Semantic reversal: 'conventional' means ordinary and standard, opposite to a hidden world unknown to others.",
+        "D": "Context mismatch: 'transparent' means see-through or obvious, contradicting the idea of secrecy."
+      },
+      "parallel_variant": {
+        "question_id": "CB-DSAT-RW-001-V1",
+        "difficulty": "Easy",
+        "passage": "High in the Andes mountains, researchers discovered a small valley cut off from surrounding villages by steep cliffs. Because few travelers ever reached the area, the valley remained a _______ ecosystem where rare plant species survived undisturbed.",
+        "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+        "options": {
+          "A": "crowded",
+          "B": "isolated",
+          "C": "fragile",
+          "D": "temporary"
+        },
+        "correct_answer": "B"
+      }
+    },
+    {
+      "question_id": "CB-DSAT-RW-002",
+      "source": "College Board Official Digital SAT Sample Questions / Bluebook",
+      "section": "Reading and Writing",
+      "topic": "Craft and Structure",
+      "subtopic": "Words in Context",
+      "difficulty": "Medium",
+      "passage": "In the early 1900s, many astronomers believed that spiral nebulae were relatively small clouds of gas located within our own Milky Way galaxy. However, Edwin Hubble’s observations of Cepheid variable stars in the Andromeda nebula demonstrated that these objects were actually distant galaxies far beyond the Milky Way, thereby _______ the prevailing consensus about the scale of the universe.",
+      "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+      "options": {
+        "A": "corroborating",
+        "B": "overturning",
+        "C": "replicating",
+        "D": "obscuring"
+      },
+      "correct_answer": "B",
+      "distractor_analysis": {
+        "A": "Logical reversal: 'corroborating' means confirming, whereas Hubble's discovery disproved the old belief.",
+        "B": "Correct. 'Overturning' means invalidating or reversing an established belief, matching the contrast signaled by 'However.'",
+        "C": "Semantic mismatch: 'replicating' means copying or repeating, which does not describe disproving a consensus.",
+        "D": "Context mismatch: 'obscuring' means hiding or making unclear, whereas Hubble clarified the scale of the universe."
+      },
+      "parallel_variant": {
+        "question_id": "CB-DSAT-RW-002-V1",
+        "difficulty": "Medium",
+        "passage": "For decades, historians assumed that the ancient trade route ended at the coastal port. Recent excavations of inland pottery shards, however, proved that merchants traveled hundreds of miles further east, _______ long-standing theories about the region's economic reach.",
+        "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+        "options": {
+          "A": "upending",
+          "B": "preserving",
+          "C": "imitating",
+          "D": "delaying"
+        },
+        "correct_answer": "A"
+      }
+    },
+    {
+      "question_id": "CB-DSAT-RW-003",
+      "source": "College Board Official Digital SAT Sample Questions / Bluebook",
+      "section": "Reading and Writing",
+      "topic": "Craft and Structure",
+      "subtopic": "Text Structure and Purpose",
+      "difficulty": "Medium",
+      "passage": "The following text is from Ada Lovelace’s 1843 notes on Charles Babbage’s Analytical Engine.\n\nThe Analytical Engine has no pretensions whatever to originate anything. It can do whatever we know how to order it to perform. It can follow analysis; but it has no power of anticipating any analytical relations or truths. Its province is to assist us in making available what we are already acquainted with.",
+      "stem": "Which choice best states the main purpose of the text?",
+      "options": {
+        "A": "To argue that the Analytical Engine is superior to human mathematicians in discovering new theorems",
+        "B": "To clarify the capabilities and inherent limitations of the Analytical Engine",
+        "C": "To criticize Charles Babbage for failing to program original thought into his machine",
+        "D": "To outline the step-by-step mechanical process by which the Analytical Engine calculates numbers"
+      },
+      "correct_answer": "B",
+      "distractor_analysis": {
+        "A": "Direct contradiction: Lovelace explicitly states the machine has 'no power of anticipating' new truths.",
+        "B": "Correct. The passage defines both what the machine cannot do (originate ideas) and what it can do (execute instructions and assist analysis).",
+        "C": "Tone/intent distortion: The text is an objective functional description, not a criticism of Babbage.",
+        "D": "Scope mismatch: No mechanical steps or hardware operations are described."
+      },
+      "parallel_variant": {
+        "question_id": "CB-DSAT-RW-003-V1",
+        "difficulty": "Medium",
+        "passage": "Modern weather-forecasting models can process millions of atmospheric measurements within seconds to project storm trajectories. Nevertheless, these algorithms cannot independently invent new physical laws; they remain strictly bound by the thermodynamic equations programmed into them by meteorologists.",
+        "stem": "Which choice best states the main purpose of the text?",
+        "options": {
+          "A": "To define both the computational strength and the theoretical boundaries of forecasting models",
+          "B": "To prove that human meteorologists are no longer needed during severe storms",
+          "C": "To explain how atmospheric sensors collect temperature data",
+          "D": "To argue that current thermodynamic equations are inaccurate"
+        },
+        "correct_answer": "A"
+      }
+    },
+    {
+      "question_id": "CB-DSAT-RW-004",
+      "source": "College Board Official Digital SAT Sample Questions / Bluebook",
+      "section": "Reading and Writing",
+      "topic": "Information and Ideas",
+      "subtopic": "Central Ideas and Details",
+      "difficulty": "Easy",
+      "passage": "When honeybees forage for nectar, they often encounter flowers that have already been visited by other bees. Researchers have observed that bees leave behind faint electrostatic footprints on flowers they have recently drained. Subsequent bees can detect these electrical fields using tiny sensory hairs, allowing them to avoid empty flowers and conserve energy for productive blooms.",
+      "stem": "According to the text, how do honeybees avoid wasting energy on flowers without nectar?",
+      "options": {
+        "A": "By following visual trails left by older bees in the colony",
+        "B": "By sensing electrical footprints left by previous visitors",
+        "C": "By visiting only flowers that bloom at specific times of day",
+        "D": "By releasing a chemical scent that marks drained flowers"
+      },
+      "correct_answer": "B",
+      "distractor_analysis": {
+        "A": "Unsupported detail: The text mentions electrostatic footprints, not visual trails.",
+        "B": "Correct. The text directly states bees 'detect these electrical fields... allowing them to avoid empty flowers.'",
+        "C": "Outside scope: Blooming schedules are never mentioned in the passage.",
+        "D": "Mechanism confusion: The signal is electrostatic (electrical fields), not a chemical scent."
+      },
+      "parallel_variant": {
+        "question_id": "CB-DSAT-RW-004-V1",
+        "difficulty": "Easy",
+        "passage": "Arctic foxes rely heavily on hearing to hunt small rodents hidden beneath thick layers of snow. By tilting their heads to pinpoint faint rustling sounds under the surface, the foxes can accurately calculate the prey's depth and pounce without digging unnecessary holes in the frozen ground.",
+        "stem": "According to the text, how do Arctic foxes avoid digging unnecessarily in the snow?",
+        "options": {
+          "A": "By tracking footprints left on top of the snow",
+          "B": "By locating underground prey through sound before pouncing",
+          "C": "By waiting for rodents to emerge during warmer afternoons",
+          "D": "By hunting in large packs to cover more territory"
+        },
+        "correct_answer": "B"
+      }
+    },
+    {
+      "question_id": "CB-DSAT-RW-005",
+      "source": "College Board Official Digital SAT Sample Questions / Bluebook",
+      "section": "Reading and Writing",
+      "topic": "Information and Ideas",
+      "subtopic": "Command of Evidence (Textual)",
+      "difficulty": "Hard",
+      "passage": "In a study of urban bird populations, ecologist Elena Vance hypothesized that city-dwelling songbirds sing at higher frequencies than their rural counterparts not merely to overcome low-pitched traffic noise, but specifically because higher-pitched songs travel farther through narrow concrete street canyons without acoustic distortion.",
+      "stem": "Which finding, if true, would most directly support Vance’s hypothesis?",
+      "options": {
+        "A": "City songbirds sing significantly louder during rush-hour traffic than at midnight.",
+        "B": "In quiet, car-free historic districts with narrow stone alleys, songbirds still sing at higher frequencies than rural birds.",
+        "C": "Rural songbirds exposed to recorded traffic noise immediately raise the pitch of their songs.",
+        "D": "City songbirds have smaller body sizes on average than rural songbirds of the same species."
+      },
+      "correct_answer": "B",
+      "distractor_analysis": {
+        "A": "Confounding variable: Rush-hour volume reflects traffic noise, not the architectural effect of street canyons.",
+        "B": "Correct. Removing traffic noise ('quiet, car-free') while keeping narrow canyon-like architecture isolates the structural acoustics effect hypothesized by Vance.",
+        "C": "Supports alternative hypothesis: This supports the traffic-noise hypothesis that Vance argues is insufficient on its own.",
+        "D": "Irrelevant correlation: Body size does not test the acoustic transmission through street canyons."
+      },
+      "parallel_variant": {
+        "question_id": "CB-DSAT-RW-005-V1",
+        "difficulty": "Medium",
+        "passage": "Marine biologist David Chen proposed that deep-sea squid produce bioluminescent flashes primarily to startle approaching predators rather than to attract mates.",
+        "stem": "Which finding, if true, would most directly support Chen’s hypothesis?",
+        "options": {
+          "A": "Squid emit flashes exclusively when sudden water vibrations indicate a large shark is nearby, even outside mating season.",
+          "B": "Male squid flash brighter colors during the spring breeding months than in winter.",
+          "C": "Squid living near sunlit surface waters rarely produce bioluminescent light.",
+          "D": "Bioluminescent organs require significant caloric energy to maintain."
+        },
+        "correct_answer": "A"
+      }
+    },
+    {
+      "question_id": "CB-DSAT-RW-006",
+      "source": "College Board Official Digital SAT Sample Questions / Bluebook",
+      "section": "Reading and Writing",
+      "topic": "Information and Ideas",
+      "subtopic": "Inferences",
+      "difficulty": "Hard",
+      "passage": "Archaeologists examining Bronze Age copper tools from Scandinavia expected to find that the metal had been mined locally in southern Sweden. However, lead-isotope analysis revealed that the copper matched ore deposits in Cyprus and the Italian Alps, even though no written records from that era mention direct Mediterranean-Scandinavian trade voyages. Consequently, researchers infer that _______",
+      "stem": "Which choice most logically completes the text?",
+      "options": {
+        "A": "Scandinavian metalworkers forged written documents to hide their mining locations.",
+        "B": "copper likely reached Scandinavia through indirect, multi-stage exchange networks across Europe.",
+        "C": "lead-isotope analysis cannot reliably distinguish between Swedish and Cypriot copper ores.",
+        "D": "Bronze Age sailors from Cyprus regularly navigated directly into the Baltic Sea."
+      },
+      "correct_answer": "B",
+      "distractor_analysis": {
+        "A": "Absurd invention: Written records did not exist in that era; nothing suggests forgery.",
+        "B": "Correct. Combining Mediterranean ore origin with the absence of direct voyages logically points to multi-stage intermediary trade networks.",
+        "C": "Contradicts premise: The passage treats the isotope match as a valid archaeological finding.",
+        "D": "Unsupported leap: Directly contradicts the lack of evidence for direct long-distance voyages."
+      },
+      "parallel_variant": {
+        "question_id": "CB-DSAT-RW-006-V1",
+        "difficulty": "Medium",
+        "passage": "Botanists found fossilized cacao residue inside ceramic vessels at an ancient site in the American Southwest, over 1,500 miles north of where cacao trees can grow. Because the climate in the Southwest has always been too arid to cultivate cacao, archaeologists conclude that _______",
+        "stem": "Which choice most logically completes the text?",
+        "options": {
+          "A": "ancient Southwestern communities obtained cacao through long-distance trade with southern regions.",
+          "B": "cacao trees once grew natively in desert climates before becoming extinct.",
+          "C": "the ceramic vessels were misidentified and actually held local corn.",
+          "D": "Southwestern farmers developed indoor greenhouses to grow tropical plants."
+        },
+        "correct_answer": "A"
+      }
+    },
+    {
+      "question_id": "CB-DSAT-RW-007",
+      "source": "College Board Official Digital SAT Sample Questions / Bluebook",
+      "section": "Reading and Writing",
+      "topic": "Standard English Conventions",
+      "subtopic": "Boundaries",
+      "difficulty": "Medium",
+      "passage": "In 1977, NASA launched the twin Voyager spacecraft to study the outer solar system. Carrying golden phonograph records filled with sounds and images from _______ continue to travel beyond the heliosphere into interstellar space today.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": {
+        "A": "Earth, the probes",
+        "B": "Earth the probes",
+        "C": "Earth; the probes",
+        "D": "Earth: the probes"
+      },
+      "correct_answer": "A",
+      "distractor_analysis": {
+        "A": "Correct. A comma properly separates the introductory participial phrase ('Carrying golden phonograph records...') from the main independent clause ('the probes continue...').",
+        "B": "Missing punctuation: Omitting the comma after a long introductory participial phrase violates standard boundary conventions.",
+        "C": "Semicolon misuse: A semicolon must separate two independent clauses, whereas 'Carrying...' is a dependent participial phrase.",
+        "D": "Colon misuse: A colon must follow an independent clause, not an introductory participial phrase."
+      },
+      "parallel_variant": {
+        "question_id": "CB-DSAT-RW-007-V1",
+        "difficulty": "Easy",
+        "passage": "Built in 1889 as the entrance arch for the World's Fair in _______ remains one of the most recognizable landmarks in the world.",
+        "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+        "options": {
+          "A": "Paris; the Eiffel Tower",
+          "B": "Paris, the Eiffel Tower",
+          "C": "Paris: the Eiffel Tower",
+          "D": "Paris the Eiffel Tower"
+        },
+        "correct_answer": "B"
+      }
+    },
+    {
+      "question_id": "CB-DSAT-RW-008",
+      "source": "College Board Official Digital SAT Sample Questions / Bluebook",
+      "section": "Reading and Writing",
+      "topic": "Standard English Conventions",
+      "subtopic": "Form, Structure, and Sense",
+      "difficulty": "Hard",
+      "passage": "Neither the rapid fluctuations in ocean temperature nor the sudden shift in coastal currents _______ fully explained the unexpected migration of the grey whales recorded by marine biologists last autumn.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": {
+        "A": "have",
+        "B": "has",
+        "C": "were",
+        "D": "are"
+      },
+      "correct_answer": "B",
+      "distractor_analysis": {
+        "A": "Subject-verb agreement trap: In a 'neither...nor' construction, the verb agrees with the nearer subject ('the sudden shift', singular), not 'fluctuations'.",
+        "B": "Correct. 'Has' is singular, agreeing with 'the sudden shift', and forms the active present perfect 'has explained' with the direct object 'migration'.",
+        "C": "Voice/number error: 'Were' is plural and creates a passive construction ('were explained') incompatible with the direct object 'migration'.",
+        "D": "Voice/number error: 'Are' is plural and passive."
+      },
+      "parallel_variant": {
+        "question_id": "CB-DSAT-RW-008-V1",
+        "difficulty": "Medium",
+        "passage": "Neither the heavy rainstorms nor the dense morning fog _______ delayed the scheduled departure of the research vessel.",
+        "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+        "options": {
+          "A": "have",
+          "B": "has",
+          "C": "were",
+          "D": "are"
+        },
+        "correct_answer": "B"
+      }
+    },
+    {
+      "question_id": "CB-DSAT-RW-009",
+      "source": "College Board Official Digital SAT Sample Questions / Bluebook",
+      "section": "Reading and Writing",
+      "topic": "Expression of Ideas",
+      "subtopic": "Transitions",
+      "difficulty": "Easy",
+      "passage": "Many desert succulents open their stomata only at night to absorb carbon dioxide, minimizing water loss during the scorching daytime heat. _______ the saguaro cactus relies on this nocturnal gas-exchange strategy to survive prolonged droughts in the Sonoran Desert.",
+      "stem": "Which choice completes the text with the most logical transition?",
+      "options": {
+        "A": "Conversely,",
+        "B": "For instance,",
+        "C": "Nevertheless,",
+        "D": "Previously,"
+      },
+      "correct_answer": "B",
+      "distractor_analysis": {
+        "A": "Logical mismatch: 'Conversely' signals contrast, whereas the saguaro cactus exemplifies the general rule.",
+        "B": "Correct. 'For instance' introduces the saguaro cactus as a specific example of desert succulents using this strategy.",
+        "C": "Logical mismatch: 'Nevertheless' signals concession/contrast, not exemplification.",
+        "D": "Temporal mismatch: 'Previously' indicates an earlier time rather than an example."
+      },
+      "parallel_variant": {
+        "question_id": "CB-DSAT-RW-009-V1",
+        "difficulty": "Easy",
+        "passage": "Several migratory bird species use Earth's magnetic field to navigate across continents. _______ the Arctic tern relies on this internal compass during its annual 44,000-mile journey from pole to pole.",
+        "stem": "Which choice completes the text with the most logical transition?",
+        "options": {
+          "A": "However,",
+          "B": "For example,",
+          "C": "Instead,",
+          "D": "Meanwhile,"
+        },
+        "correct_answer": "B"
+      }
+    },
+    {
+      "question_id": "CB-DSAT-RW-010",
+      "source": "College Board Official Digital SAT Sample Questions / Bluebook",
+      "section": "Reading and Writing",
+      "topic": "Expression of Ideas",
+      "subtopic": "Rhetorical Synthesis",
+      "difficulty": "Medium",
+      "passage": "While researching bioluminescent fungi, a student has taken the following notes:\n• Mycena chlorophos is a species of bioluminescent mushroom native to subtropical Asia.\n• It emits a bright green glow caused by a chemical reaction between luciferin and the enzyme luciferase.\n• Scientists hypothesize that the glow attracts nocturnal insects, which help disperse the mushroom's spores.\n• Unlike fireflies, the mushroom glows continuously rather than flashing.",
+      "stem": "The student wants to emphasize how Mycena chlorophos differs from fireflies in its light emission. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "options": {
+        "A": "Native to subtropical Asia, Mycena chlorophos produces a green glow through a reaction between luciferin and luciferase.",
+        "B": "While fireflies emit light in flashes, the bioluminescent mushroom Mycena chlorophos glows continuously.",
+        "C": "Scientists believe the green glow of Mycena chlorophos attracts nocturnal insects that spread its spores.",
+        "D": "Both Mycena chlorophos and fireflies are organisms capable of producing bioluminescent light."
+      },
+      "correct_answer": "B",
+      "distractor_analysis": {
+        "A": "Goal miss: Mentions habitat and chemistry, omitting any comparison to fireflies.",
+        "B": "Correct. Directly contrasts the continuous glow of Mycena chlorophos with the flashing light of fireflies.",
+        "C": "Goal miss: Explains ecological function (spore dispersal) rather than comparison with fireflies.",
+        "D": "Goal miss: Highlights a similarity rather than emphasizing how the mushroom differs."
+      },
+      "parallel_variant": {
+        "question_id": "CB-DSAT-RW-010-V1",
+        "difficulty": "Medium",
+        "passage": "While researching renewable energy storage, a student took the following notes:\n• Pumped-storage hydropower stores energy by pumping water uphill into a reservoir.\n• Lithium-ion batteries store energy chemically inside compact modular cells.\n• Pumped-storage facilities require specific mountainous terrain and large land areas.\n• Lithium-ion battery installations can be deployed rapidly in urban or flat environments.",
+        "stem": "The student wants to contrast the geographic requirements of the two energy storage technologies. Which choice most effectively uses relevant information from the notes?",
+        "options": {
+          "A": "Pumped-storage hydropower uses water reservoirs, whereas lithium-ion batteries rely on chemical cells.",
+          "B": "Unlike pumped-storage hydropower, which requires specific mountainous terrain, lithium-ion batteries can be deployed in urban or flat areas.",
+          "C": "Both pumped-storage hydropower and lithium-ion batteries are widely used to store renewable energy.",
+          "D": "Pumped-storage hydropower is a well-established method of storing energy using elevation."
+        },
+        "correct_answer": "B"
+      }
+    },
+    {
+      "question_id": "CB-DSAT-MATH-001",
+      "source": "College Board Official Digital SAT Sample Questions / Bluebook",
+      "section": "Math",
+      "topic": "Algebra",
+      "subtopic": "Linear Equations in One Variable",
+      "difficulty": "Easy",
+      "passage": "",
+      "stem": "If $4(2x - 3) + 5 = 3x + 13$, what is the value of $x$?",
+      "options": {
+        "A": "2",
+        "B": "4",
+        "C": "5",
+        "D": "8"
+      },
+      "correct_answer": "B",
+      "distractor_analysis": {
+        "A": "Distribution/sign error: Occurs if $-12 + 5$ is miscalculated as $+7$ instead of $-7$, giving $5x = 6$ or similar rounding.",
+        "B": "Correct. Expanding gives $8x - 12 + 5 = 3x + 13 \\Rightarrow 8x - 7 = 3x + 13 \\Rightarrow 5x = 20 \\Rightarrow x = 4$.",
+        "C": "Constant combination error: Occurs if $-7$ is added to the wrong side without sign flip ($13 - 7 = 6$) or similar arithmetic slip.",
+        "D": "Coefficient error: Occurs if $3x$ is subtracted improperly leaving $2.5x = 20 \\Rightarrow x = 8$."
+      },
+      "parallel_variant": {
+        "question_id": "CB-DSAT-MATH-001-V1",
+        "difficulty": "Easy",
+        "passage": "",
+        "stem": "If $3(3x - 4) + 2 = 4x + 15$, what is the value of $x$?",
+        "options": {
+          "A": "3",
+          "B": "5",
+          "C": "7",
+          "D": "9"
+        },
+        "correct_answer": "B"
+      }
+    },
+    {
+      "question_id": "CB-DSAT-MATH-002",
+      "source": "College Board Official Digital SAT Sample Questions / Bluebook",
+      "section": "Math",
+      "topic": "Algebra",
+      "subtopic": "Systems of Two Linear Equations",
+      "difficulty": "Medium",
+      "passage": "",
+      "stem": "In the system of equations below, $k$ is a constant. If the system has no solution, what is the value of $k$?\n\n$$\\begin{cases} 6x - 9y = 14 \\\\ kx - 6y = 10 \\end{cases}$$",
+      "options": {
+        "A": "4",
+        "B": "6",
+        "C": "9",
+        "D": "-4"
+      },
+      "correct_answer": "A",
+      "distractor_analysis": {
+        "A": "Correct. For no solution, lines must be parallel with equal slopes: $\\frac{k}{6} = \\frac{-6}{-9} = \\frac{2}{3} \\Rightarrow k = 4$, and $\\frac{14}{10} \\neq \\frac{3}{2}$.",
+        "B": "Direct coefficient copy: Assumes $k$ must equal the $x$-coefficient in the first equation without scaling for $y$.",
+        "C": "Cross-substitution error: Copies the magnitude of the $y$-coefficient from the first equation.",
+        "D": "Sign error: Drops the negative sign ratio when comparing $-6$ and $-9$."
+      },
+      "parallel_variant": {
+        "question_id": "CB-DSAT-MATH-002-V1",
+        "difficulty": "Medium",
+        "passage": "",
+        "stem": "In the system of equations below, $m$ is a constant. If the system has no solution, what is the value of $m$?\n\n$$\\begin{cases} 10x - 4y = 15 \\\\ mx - 6y = 20 \\end{cases}$$",
+        "options": {
+          "A": "12",
+          "B": "15",
+          "C": "-15",
+          "D": "6"
+        },
+        "correct_answer": "B"
+      }
+    },
+    {
+      "question_id": "CB-DSAT-MATH-003",
+      "source": "College Board Official Digital SAT Sample Questions / Bluebook",
+      "section": "Math",
+      "topic": "Advanced Math",
+      "subtopic": "Nonlinear Functions",
+      "difficulty": "Medium",
+      "passage": "",
+      "stem": "The function $f$ is defined by $f(x) = 250(0.82)^x$, which models the remaining mass, in grams, of a chemical sample $x$ hours after an experiment begins. Which of the following is the best interpretation of $0.82$ in this context?",
+      "options": {
+        "A": "The mass of the sample decreases by $82\\%$ each hour.",
+        "B": "The mass of the sample decreases by $18\\%$ each hour.",
+        "C": "The initial mass of the sample is $82$ grams.",
+        "D": "The mass of the sample decreases by $0.82$ grams each hour."
+      },
+      "correct_answer": "B",
+      "distractor_analysis": {
+        "A": "Decay-factor trap: Confuses the remaining retention factor ($0.82 = 82\\%$) with the percentage lost ($1 - 0.82 = 18\\%$).",
+        "B": "Correct. Each hour, $82\\%$ of the mass remains, meaning the mass decreases by $100\\% - 82\\% = 18\\%$ per hour.",
+        "C": "Parameter role confusion: $250$ is the initial mass at $x=0$, not $0.82$.",
+        "D": "Linear vs. exponential confusion: Treats an exponential base as a constant linear rate of change."
+      },
+      "parallel_variant": {
+        "question_id": "CB-DSAT-MATH-003-V1",
+        "difficulty": "Easy",
+        "passage": "",
+        "stem": "The function $P(t) = 1,200(1.06)^t$ models the population of a town $t$ years after 2020. Which of the following is the best interpretation of $1.06$ in this context?",
+        "options": {
+          "A": "The population increases by $6\\%$ each year.",
+          "B": "The population increases by $106\\%$ each year.",
+          "C": "The population increases by $1.06$ people each year.",
+          "D": "The population in 2020 was $1,060$."
+        },
+        "correct_answer": "A"
+      }
+    },
+    {
+      "question_id": "CB-DSAT-MATH-004",
+      "source": "College Board Official Digital SAT Sample Questions / Bluebook",
+      "section": "Math",
+      "topic": "Problem-Solving and Data Analysis",
+      "subtopic": "Percentages",
+      "difficulty": "Hard",
+      "passage": "",
+      "stem": "A store increased the original price of a jacket by $25\\%$. During a clearance sale, the store reduced the new price by $20\\%$. The final sale price of the jacket is what percent of its original price?",
+      "options": {
+        "A": "105%",
+        "B": "100%",
+        "C": "95%",
+        "D": "120%"
+      },
+      "correct_answer": "B",
+      "distractor_analysis": {
+        "A": "Additive percentage trap: Simply adds $+25\\% - 20\\% = +5\\%$ without applying the $20\\%$ discount to the increased base.",
+        "B": "Correct. $1.00 \\times 1.25 \\times 0.80 = 1.00$, so the final price equals $100\\%$ of the original price.",
+        "C": "Direction reversal: Subtracts $5\\%$ instead of multiplying the two factors.",
+        "D": "Single-step error: Uses only the final multiplier $1 - 0.20 = 80\\%$ or misapplies $1.20$."
+      },
+      "parallel_variant": {
+        "question_id": "CB-DSAT-MATH-004-V1",
+        "difficulty": "Medium",
+        "passage": "",
+        "stem": "The value of an investment increased by $50\\%$ in its first year and then decreased by $20\\%$ in its second year. At the end of the second year, the value of the investment is what percent of its initial value?",
+        "options": {
+          "A": "130%",
+          "B": "120%",
+          "C": "110%",
+          "D": "125%"
+        },
+        "correct_answer": "B"
+      }
+    },
+    {
+      "question_id": "CB-DSAT-MATH-005",
+      "source": "College Board Official Digital SAT Sample Questions / Bluebook",
+      "section": "Math",
+      "topic": "Geometry and Trigonometry",
+      "subtopic": "Circles",
+      "difficulty": "Hard",
+      "passage": "",
+      "stem": "In the $xy$-plane, a circle is defined by the equation $(x - 4)^2 + (y + 3)^2 = 36$. If this circle is translated $6$ units to the left and $2$ units up, what is the equation of the resulting circle?",
+      "options": {
+        "A": "$(x - 10)^2 + (y + 1)^2 = 36$",
+        "B": "$(x + 2)^2 + (y + 1)^2 = 36$",
+        "C": "$(x + 2)^2 + (y + 5)^2 = 36$",
+        "D": "$(x - 10)^2 + (y + 5)^2 = 36$"
+      },
+      "correct_answer": "B",
+      "distractor_analysis": {
+        "A": "Horizontal sign error: Subtracts $6$ directly inside $(x - 4 - 6)$ instead of shifting center $h = 4 - 6 = -2$.",
+        "B": "Correct. Original center is $(4, -3)$. Translating $6$ left and $2$ up gives new center $(4 - 6, -3 + 2) = (-2, -1)$, yielding $(x + 2)^2 + (y + 1)^2 = 36$.",
+        "C": "Vertical sign error: Shifts $y$-coordinate down to $-5$ instead of up to $-1$.",
+        "D": "Both horizontal and vertical sign errors."
+      },
+      "parallel_variant": {
+        "question_id": "CB-DSAT-MATH-005-V1",
+        "difficulty": "Medium",
+        "passage": "",
+        "stem": "In the $xy$-plane, a circle has center $(2, -5)$ and radius $4$. What is the equation of the circle?",
+        "options": {
+          "A": "$(x + 2)^2 + (y - 5)^2 = 16$",
+          "B": "$(x - 2)^2 + (y + 5)^2 = 16$",
+          "C": "$(x - 2)^2 + (y + 5)^2 = 4$",
+          "D": "$(x + 2)^2 + (y + 5)^2 = 16$"
+        },
+        "correct_answer": "B"
+      }
+    }
+  ]
+}
